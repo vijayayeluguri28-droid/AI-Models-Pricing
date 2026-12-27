@@ -35,6 +35,17 @@ An interactive Power BI dashboard was developed to present pricing information t
 - Pricing Trends and Variations
 - Interactive Data Visualizations
 
+## 📊 Dashboard Preview
+
+### Dashboard View 1
+![Dashboard 1](Screenshot%202026-12-27%20120507.png)
+
+### Dashboard View 2
+![Dashboard 2](Screenshot%202026-12-27%20120520.png)
+
+### Dashboard View 3
+![Dashboard 3](Screenshot%202026-12-27%20120532.png)
+
 ## 💡 Project Outcome
 
 Developed an interactive Power BI dashboard to explore AI model pricing and historical price variations, making pricing information easier to understand and compare.
